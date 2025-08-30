@@ -1,5 +1,5 @@
 ; Exchange 1KB of data between location 58000 and 23000 
-; using a buffer from location 65000. (without string instructions)
+; (without string instructions)
 
 .model small
 
