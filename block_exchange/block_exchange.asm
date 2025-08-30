@@ -16,11 +16,11 @@ start:
     MOV CX, 0400H
 
 back:
-    MOV AX, DS:[SI]
-    MOV BX, ES:[DI]
+    MOV AL, DS:[SI]
+    MOV BL, ES:[DI]
 
-    MOV DS:[SI], BX
-    MOV ES:[DI], AX
+    MOV DS:[SI], BL
+    MOV ES:[DI], AL
 
     INC SI
     INC DI
