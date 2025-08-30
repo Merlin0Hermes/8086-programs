@@ -13,17 +13,17 @@ start:
     MOV SI, 8000H
     MOV DI, 3000H
 
-    MOV CX, 0400H
+    MOV CX, 0200H
 
 back:
-    MOV AL, DS:[SI]
-    MOV BL, ES:[DI]
+    MOV AX, DS:[SI]
+    MOV BX, ES:[DI]
 
-    MOV DS:[SI], BL
-    MOV ES:[DI], AL
+    MOV DS:[SI], BX
+    MOV ES:[DI], AX
 
-    INC SI
-    INC DI
+    ADD SI, 2
+    ADD DI, 2
 
     LOOP back
 
