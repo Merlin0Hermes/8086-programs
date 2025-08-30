@@ -11,9 +11,9 @@ start:
     MOV ES, AX
     MOV SI, 8000H
     MOV DI, 5000H
-    MOV CX, 0400H
+    MOV CX, 0200H
     CLD
-    REP MOVSB
+    REP MOVSW
 
     MOV AX, 5000H
     MOV DS, AX
@@ -21,9 +21,9 @@ start:
     MOV ES, AX
     MOV SI, 7000H
     MOV DI, 8000H
-    MOV CX, 0400H
+    MOV CX, 0200H
     CLD
-    REP MOVSB
+    REP MOVSW
 
     MOV AX, 6000H
     MOV DS, AX
@@ -31,9 +31,9 @@ start:
     MOV ES, AX
     MOV SI, 5000H
     MOV DI, 7000H
-    MOV CX, 0400H
+    MOV CX, 0200H
     CLD
-    REP MOVSB
+    REP MOVSW
 
     MOV AH, 4CH
     INT 21H
