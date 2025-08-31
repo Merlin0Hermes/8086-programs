@@ -26,7 +26,7 @@ next:
 
     MOV [SI], BX
 
-    MOV 4CH, AH
+    MOV AH, 4CH
     INT 21H
 
 end start
