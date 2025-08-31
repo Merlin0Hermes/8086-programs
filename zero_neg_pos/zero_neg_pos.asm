@@ -2,6 +2,8 @@
 ; starting at location 42000H
 ; Store the result after the series in pos, neg, zero order
 
+.model small
+
 .code
 start:
     MOV AX, 4000H
@@ -13,10 +15,9 @@ start:
 
 back:
     MOV AL, [SI]
-    ADD AL, 00H
-    JZ zero
-    ROL AL, 1
-    JC negative
+    CMP AL, 00H
+    JE zero
+    JL negative
     INC BL
     JMP next
 negative:
