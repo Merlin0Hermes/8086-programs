@@ -1,6 +1,9 @@
 *.EXE
 *.ERR
 *.OBJ
+*.SWP
 
 test.asm
 turboc-tasm
+TC
+tasm
