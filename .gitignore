@@ -2,6 +2,7 @@
 *.ERR
 *.OBJ
 *.SWP
+*.MAP
 
 test.asm
 turboc-tasm
